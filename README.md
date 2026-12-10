@@ -4,6 +4,10 @@
 
 **Crawl readable SMB shares for passwords, private keys, password vaults, unattend files, connection strings, cloud keys and VM disks — secrets masked by default.**
 
+![ShareSecrets — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Readable file shares are the most common source of credentials in an internal test: deployment scripts with `net use`
 passwords, `web.config` connection strings, unattend.xml files with the local administrator password, KeePass
 databases, SSH keys, `.env` files with cloud keys, and backups of whole virtual machines.

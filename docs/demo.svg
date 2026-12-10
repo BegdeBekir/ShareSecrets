@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1225" height="654" viewBox="0 0 1225 654" role="img" aria-label="sharesecrets — network lab (Samba AD + services)">
+<rect width="1225" height="654" rx="10" fill="#0d1117"/>
+<rect width="1225" height="30" rx="10" fill="#161b22"/><rect y="20" width="1225" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="612" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">sharesecrets — network lab (Samba AD + services)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">sharesecrets --from scan.json -u auditor -p '***' -d lab.local</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  FILE                                                          RULE                        MATCH                                            …</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">--------  ------------------------------------------------------------  --------------------------  -------------------------------------------------…</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">critical  \\10.77.0.10\sysvol\lab.local\Policies\{31B2F340-016D-11D2-…  gpp-cpassword               &lt;Groups clsid="{3125E937-EB16-4b4c-9934-544FC6D24…</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">high      \\10.77.0.10\netlogon\logon.bat:2                             net-use-password            net use H: \\files01\home /user:LAB\svc_map Ma***…</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">high      \\10.77.0.10\sysvol\lab.local\scripts\logon.bat:2             net-use-password            net use H: \\files01\home /user:LAB\svc_map Ma***…</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">high      \\10.77.0.20\finance\backup\web\web.config:3                  connection-string-password  &lt;add name="db" connectionString="Server=sql01;Dat…</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">high      \\10.77.0.20\finance\deploy\unattend.xml                      unattend                    Windows unattended-setup file (often holds the lo…</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">high      \\10.77.0.20\finance\deploy\unattend.xml:1                    unattend-password           &lt;unattend&gt;&lt;AutoLogon&gt;&lt;Password&gt;&lt;Value&gt;UA*********…</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">high      \\10.77.0.20\public\IT\keys\id_rsa                            private-key                 Private key or certificate store                 …</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">high      \\10.77.0.20\public\IT\keys\id_rsa:1                          private-key-block           -----BEGIN OPENSSH PRIVATE KEY-----              …</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">high      \\10.77.0.20\public\IT\keys\passwords.kdbx                    password-vault              Password manager database (crackable offline)    …</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">high      \\10.77.0.20\public\IT\scripts\deploy.ps1:1                   securestring-plaintext      $pw = ConvertTo-SecureString 'De*********1' -AsPl…</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">high      \\10.77.0.20\public\IT\scripts\map_drives.bat:2               net-use-password            net use Z: \\files01\finance /user:LAB\svc_backup…</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">high      \\10.77.0.20\public\Users\bob\Desktop\.env:1                  aws-access-key              AWS_ACCESS_KEY_ID=AK************E                …</tspan></text>
+<text x="20" y="341"><tspan fill="#c9d1d9">high      \\10.77.0.20\public\Users\bob\Desktop\.env:2                  aws-secret-key              AWS_SECRET_ACCESS_KEY=wJ************Y            …</tspan></text>
+<text x="20" y="359"><tspan fill="#c9d1d9">medium    \\10.77.0.20\finance\backup\erp_2023.bak                      database-backup             Database backup / dump                           …</tspan></text>
+<text x="20" y="377"><tspan fill="#c9d1d9">medium    \\10.77.0.20\public\Users\bob\Desktop\.env                    env-file                    Application environment / config file with secret…</tspan></text>
+<text x="20" y="413"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET          FINDING</tspan></text>
+<text x="20" y="431"><tspan fill="#484f58">--------  --------------  --------------------------------------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="449"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  10.77.0.10:445  Group Policy Preferences cpassword (decryptable, MS14-025) in \\10.77.0.10\sysvol\lab.local\Policies\{31B2F34…</tspan></text>
+<text x="20" y="467"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.10:445  Password on a 'net use' / 'runas' command line in \\10.77.0.10\sysvol\lab.local\scripts\logon.bat</tspan></text>
+<text x="20" y="485"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.10:445  Password on a 'net use' / 'runas' command line in \\10.77.0.10\netlogon\logon.bat</tspan></text>
+<text x="20" y="503"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  AWS access key id in \\10.77.0.20\public\Users\bob\Desktop\.env</tspan></text>
+<text x="20" y="521"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  Password on a 'net use' / 'runas' command line in \\10.77.0.20\public\IT\scripts\map_drives.bat</tspan></text>
+<text x="20" y="539"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  Plain-text password converted to SecureString in \\10.77.0.20\public\IT\scripts\deploy.ps1</tspan></text>
+<text x="20" y="557"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  Private key or certificate store in \\10.77.0.20\public\IT\keys\id_rsa</tspan></text>
+<text x="20" y="575"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  Password manager database (crackable offline) in \\10.77.0.20\public\IT\keys\passwords.kdbx</tspan></text>
+<text x="20" y="593"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  Password in a connection string in \\10.77.0.20\finance\backup\web\web.config</tspan></text>
+<text x="20" y="611"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      10.77.0.20:445  Windows unattended-setup file (often holds the local administrator password) in \\10.77.0.20\finance\deploy\u…</tspan></text>
+<text x="20" y="629"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    10.77.0.20:445  Database backup / dump in \\10.77.0.20\finance\backup\erp_2023.bak</tspan></text>
+</g>
+</svg>
